@@ -8,8 +8,16 @@ For my requirement this involved making sure that I have four green barriers tha
 
 In this code I first started all pygame modules hence the 'pygame.init()' code and created a display for the game being 800 pixels wide and 600 pixels tall. I then created two sprite groups with the names 'player_bullets' and 'enemy_bullets' to hold bullets fired by the player and the enemy.
 
-<img width="979" height="759" alt="Screenshot 2025-12-09 215108" src="https://github.com/user-attachments/assets/ca01605a-a5c0-4ba8-a8b7-49ccde07f931" />
+<img width="982" height="756" alt="Screenshot 2025-12-10 092525" src="https://github.com/user-attachments/assets/ba999da2-a423-48a3-abeb-f0a63a29d34e" />
 
 In this code I started off by creating a class based off an element to build large structures in my game, with this being the four green barriers. I then added some variables such as size and colour to give my object colour and portray how it looks on the screen. Moreover, I made sure that the size parameters and position of the 'Tile' class was all good so that my barriers looks good in game. Finally, I created the shape by defining the tiles with 1s and 0s for where to put a tile and where to leave it empty just like binary.
 
 This is the image I created for the barrier that goes along with the other 3 barriers.  <img width="104" height="60" alt="Screenshot 2025-12-09 221504" src="https://github.com/user-attachments/assets/f48d581d-ef4b-4366-9e62-eb12e9034b23" />
+
+<img width="812" height="518" alt="Screenshot 2025-12-10 092726" src="https://github.com/user-attachments/assets/f7c9c73c-65c8-48eb-9e57-5b50d92ded87" />
+
+This code is the complete tile shape build for the 2D pattern above being the green barrier for the game. In this code I mainly focused on size and position handling.
+
+<img width="801" height="525" alt="Screenshot 2025-12-10 095406" src="https://github.com/user-attachments/assets/a5d48a85-02cf-48d9-bf06-18b79cc97ce5" />
+
+This code is all about the barrier creation using a Sprite Group with each of the barriers have different positions near the bottom of the screen for the game. They each have good spacing for our Space Invaders game and are drawn to the screen so that they display to the person playing.
