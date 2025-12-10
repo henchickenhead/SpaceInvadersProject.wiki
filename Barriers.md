@@ -10,7 +10,7 @@ In this code I first started all pygame modules hence the 'pygame.init()' code a
 
 <img width="982" height="756" alt="Screenshot 2025-12-10 092525" src="https://github.com/user-attachments/assets/ba999da2-a423-48a3-abeb-f0a63a29d34e" />
 
-In this code I started off by creating a class based off an element to build large structures in my game, with this being the four green barriers. I then added some variables such as size and colour to give my object colour and portray how it looks on the screen. Moreover, I made sure that the size parameters and position of the 'Tile' class was all good so that my barriers looks good in game. Finally, I created the shape by defining the tiles with 1s and 0s for where to put a tile and where to leave it empty just like binary.
+In this code I started off by creating a class based off an element to build large structures in my game, with this being the four green barriers. I then added some variables such as size and colour to give my object colour and portray how it looks on the screen. Moreover, I made sure that the size parameters and position of the 'Tile' class was all good so that my barriers look good in game. Finally, I created the shape by defining the tiles with 1s and 0s for where to put a tile and where to leave it empty just like binary.
 
 This is the image I created for the barrier that goes along with 3 other barriers.  <img width="104" height="60" alt="Screenshot 2025-12-09 221504" src="https://github.com/user-attachments/assets/f48d581d-ef4b-4366-9e62-eb12e9034b23" />
 
@@ -20,7 +20,7 @@ This code is the complete tile shape build for the 2D pattern above being the gr
 
 <img width="801" height="525" alt="Screenshot 2025-12-10 095406" src="https://github.com/user-attachments/assets/a5d48a85-02cf-48d9-bf06-18b79cc97ce5" />
 
-This code is all about the barrier creation using a Sprite Group with each of the barriers have different positions near the bottom of the screen for the game. They each have good spacing for our Space Invaders game and are drawn to the screen so that they display to the person playing.
+This code is all about the barrier creation using a Sprite Group with each of the barriers having different positions near the bottom of the screen for the game. They each have good spacing for our Space Invaders game and are drawn to the screen so that they display to the person playing.
 
 <img width="940" height="631" alt="Screenshot 2025-12-10 140150" src="https://github.com/user-attachments/assets/1da0aace-6599-4174-8659-57296f32a8eb" />
 
