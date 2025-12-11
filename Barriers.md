@@ -16,7 +16,7 @@ This is the image I created for the barrier that goes along with 3 other barrier
 
 <img width="812" height="518" alt="Screenshot 2025-12-10 092726" src="https://github.com/user-attachments/assets/f7c9c73c-65c8-48eb-9e57-5b50d92ded87" />
 
-This code is the complete tile shape build for the 2D pattern above being the green barrier for the game. In this code I mainly focused on size and position handling with the tile size being 3, making sure that the barrier is not too big for the game as the game would be too easy to play for user experience.
+This code is the complete tile shape build for the 2D pattern above being the green barrier for the game. In this code I mainly focused on size and position handling with the tile size being 3, making sure that the barrier is not too big for the game as the game would be too easy to play for the user experience.
 
 <img width="801" height="525" alt="Screenshot 2025-12-10 095406" src="https://github.com/user-attachments/assets/a5d48a85-02cf-48d9-bf06-18b79cc97ce5" />
 
