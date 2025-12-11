@@ -2,10 +2,12 @@ Structure
 1.	Definition of classes - a class for every type of onscreen object
 2.	Initialisation - initialise the display and create the starting objects
 3.	Game loop - check for user input and update all the on screen objects
+
 Use of Pygame
 The programme makes use of the pygame modules:
-pygame.pygame.Sprite class - all the classes in the programme are based on the pygame sprite class. The update() method of this class is designed to be overidden to control sprite behaviour [include ref to pygame.sprite.update() documentation] and I have used this to update behaviour of each on screen objects Use. The update() method is called for every sprite during each iteration of the game loop to achieve this.
-pygames.sprite.Groups - I have made use pygame sprite groups as this provides an easy way to call the update() method for every sprite as well as to draw every sprite. Groups are also used to detect collisions (see below)
+pygame.pygame.Sprite class - all the classes in the programme are based on the pygame sprite class. The update() method of this class is designed to be overidden to control sprite behaviour referencing this link i found https://www.pygame.org/docs/ref/sprite.html and I have used this to update behaviour of each on screen objects Use. The update() method is called for every sprite during each iteration of the game loop to achieve this.
+pygames.sprite.Groups - I have made use of pygame sprite groups as this provides an easy way to call the update() method for every sprite as well as to draw every sprite. sprite groups are also used to detect collisions (see below)
+
 Pygame.sprite.collisiondetect() - this is used to detect collisions between sprites. For the gun platform implementation, the gun platform has to detect if it has collided with any sprites in the group of bomb sprites and the bullet objects have to detect if they have collided with any sprites in the space invaders group. All  sprite objects are added to a sprite group when created and removed from that group when they go out of scope (i.e. they are destroyed in a collision or they leave the visible screen area)
 pygame.surface - the screen on which all the sprites are drawn
 
@@ -34,7 +36,7 @@ Methods -
      __init__(x,y) - the __init__ method will set the starting location when the gun platform is created
       shootBullet() - this will create a bullet object at the end of the gun platform barrel. It is also added to the bullet_sprites group. This method can be called when user input for firing the gun is detected in the game loop.
       explode() - triggers the animation for the gun platform exploding and decreases the number of lives left. This method should be called when the gun platform collides with a space invaders group bomb.
-      update() - this overrides the base sprite update() method and should be called at every iteration of the game loop. This method detects of the gun platform has collided with any sprites in the bomb_sprites group. If it has, the explode(0 method is called.
+      update() - this overrides the base sprite update() method and should be called at every iteration of the game loop. This method detects if the gun platform has collided with any sprites in the bomb_sprites group. If it has, the explode() method is called.
 
 
 ******* Add the other classes here ******
@@ -47,17 +49,19 @@ The start of the main programme initialise the starting state of the game by doi
 Game Loop
 The game loop iterates until a pygame.QUIT event is detected (i.e. the user closes the game window). The structure if the game loop is as follows:
 
+Draw the background image which clear the screen
+
 Check for user input events - valid events are
       Quit - the game ends
       Space bar pressed - the fire Bullet() method on the gun platform is called
       Left arrow key held down - the moveLeft() method on the gun platform is called
-      Right arrow key held down - the moveLeft() method on the gun platform is called
+      Right arrow key held down - the moveRight() method on the gun platform is called
 
 Update sprites - each sprite update() method is called to update spright behaviour.
 
 Draw sprites - all sprites in each sprite groups are redrawn
 
-Screen updated - the screen background is refreshed  and the the surface is updated to display the redrawn sprites.
+Screen updated - the display is updated to display the sprites
 
 
 
