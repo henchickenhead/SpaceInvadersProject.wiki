@@ -27,3 +27,7 @@ This code is all about the barrier creation using a Sprite Group with each of th
 For the above code I focused on the bullet barriers collision handling for the player bullets and enemy bullets with the 'sprite collide' function. I then focused on the movement of the bullets with the player bullets moving upward and enemy bullets moving down and making sure that when the bullet goes off-screen, it is deleted so that performance of the game is not interrupted.
 
 This is the requirement 3 complete with four green barriers on the game screen that take damage from the player and enemy. I tested this code and it is working as expected.
+
+FYI : This code has been slightly restructured to align with all our code and additions have been made to the code in the shape.py section on GitHub but this code above does as intended in terms of game logic and collision handling.
+
+Thanks for Reading.
