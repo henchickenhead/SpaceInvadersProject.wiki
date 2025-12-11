@@ -7,7 +7,9 @@ I broke the aliens requirement down into the following smaller requirements:
 4. detect when the border has been hit, drop the group down, and change their direction
 5. randomly shoot when the aliens move
 6. Have it so that the aliens get shot by the players bullets, and disappear, and the speed increases as aliens die. 
+7. Collation
 
+All screenshots of code displayed are from the final product or very close to.
 
 ### Requirement 1
 Firstly, I set out to create the Alien sprites. 
@@ -49,7 +51,7 @@ This was a little harder to test for as the size of the screen became an importa
 
 Something else I also had to do was make it so that the aliens could be shown on the screen from a single method call, which was used above, is this: 
 
-<img width="588" height="198" alt="image" src="https://github.com/user-attachments/assets/239e3a48-2f29-434c-9637-238627170da9" />
+<img width="397" height="94" alt="image" src="https://github.com/user-attachments/assets/a6cca310-f0b0-4520-a80d-1c89ca997ee2" />
 
 ### Requirement 3 
 This requirement entails having the aliens be able to move left and right. Firstly, I set out to have a method in the individual alien class that just moves the alien left or right based on a Boolean for the direction. 
@@ -77,3 +79,35 @@ This method is called every frame to detect when the aliens are at the border, a
 That shows how I completed requirement 4. Testing this requirement was a bit more difficult before I had all of the requirements refined, as detection of the edge wasn't working quite right until I stored the xPos for each alien as I wasn't initially saving that. It was also a bit of a task when figuring out the spacing for how much the aliens would drop down by but then I came to the solution that it would be the same as the spacing between rows of aliens. 
 
 ### Requirement 5
+This is the requirement relating to the aliens randomly shooting. To begin with, I created a new class for the bullets, as it would have its own declaration and method for moving, so it was easiest to have this be declared as its own class. It takes in a position as a parameter, so that it will be able to be shot from the alien. I was initially planning on having a pattern for it but then I realised it was a lot simpler to just have the bullets as a full square that drops down. I also have a method that moves the bullet, and its only purpose is, surprisingly, to move the bullet downwards. 
+
+Here is the class for the Bullet: 
+
+<img width="500" height="222" alt="image" src="https://github.com/user-attachments/assets/1a271e6b-9a70-4bbe-8fe9-5075e4b77fe6" />
+
+Next I created a method in the individual alien class for it to shoot, as that is needed to be able to have the position of the alien so that it knows where the bullet should spawn from, and it also returns the bullet, so that it can be stored in an array later on. 
+
+<img width="590" height="86" alt="image" src="https://github.com/user-attachments/assets/abda546d-2459-4809-99f0-5babfda60775" />
+
+After that, I needed to have a method that gets called for the alien to be randomly selected out of the array, and I have chosen out of simplicity for the only the lowest alien of each column can shoot at a time, as this will prevent clutter. First I started with declaring the bullets as a sprite group to be added to within the alien group class.
+
+<img width="371" height="20" alt="image" src="https://github.com/user-attachments/assets/5a7afe64-ea07-4c45-ac64-16a98229c0ec" />
+
+After that, I created a method that firstly checks how many bullets are live, and then goes about trying to randomly select up to four aliens to shoot, then it calls the shoot method from the micro class and adds the bullet to the sprite group, meaning that only a handful of bullets can be live at once. 
+
+<img width="382" height="422" alt="image" src="https://github.com/user-attachments/assets/f3e6a496-7c32-4a52-a5e3-32294cb379d9" />
+
+Now that these bullets are all stored in a self contained sprite group, it means that they can be passed outside of the script to be accessed by the player code to detect when it gets shot. 
+
+<img width="215" height="40" alt="image" src="https://github.com/user-attachments/assets/eaf72ea3-eab2-4f00-861a-700b6794571a" />
+
+This was very difficult when testing as it took a lot of time getting the random shooting correct, as well as I wasn't able to test the effectiveness of the bullets until I had seen how the others in the group had their bullet detections set. The randomness was also very difficult as it wasn't behav0ing quite right and kept on firing from the same alien each time. 
+Luckily I was able to mark requirement 5 as complete after that. 
+
+### Requirement 6
+This is in many ways the last proper requirement dealing only with the Aliens themselves. Luckily, because I have done everything as exportable classes and methods, only a handful of lines of my code need to be called from the collated file. 
+For this, I just had to create a single method that gets called each frame, that takes in the Player bullets as a sprite group, and checks to see if it has collided with each of the aliens, and if it has, it removed the alien from the Array, and increases the speed by a small amount. 
+
+<img width="706" height="248" alt="image" src="https://github.com/user-attachments/assets/f869c8c1-48cc-487d-b6ae-073ce9a7386b" />
+
+This marks the end of my requirements on their own.
