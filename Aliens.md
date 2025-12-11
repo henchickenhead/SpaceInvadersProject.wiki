@@ -110,4 +110,4 @@ For this, I just had to create a single method that gets called each frame, that
 
 <img width="706" height="248" alt="image" src="https://github.com/user-attachments/assets/f869c8c1-48cc-487d-b6ae-073ce9a7386b" />
 
-This marks the end of my requirements on their own.
+This marks the end of my requirements on their own. After this I went on to work on collating the code altogether, which can be found in the collation wiki page, or [Here](https://github.com/henchickenhead/SpaceInvadersProject/wiki/Collation)
