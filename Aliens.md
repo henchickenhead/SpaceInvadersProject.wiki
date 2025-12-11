@@ -21,10 +21,9 @@ Once I was done with that showing how the aliens would look, I started looking o
 I then looked online at the best way of having this display and so I reused some parts I had seen to create a method that builds the Alien on the screen: 
 <img width="522" height="198" alt="image" src="https://github.com/user-attachments/assets/535ca50b-5335-4606-9c14-5af7c60abaa3" />
 
-I then went and created a class for the tiles of the alien, as well as a separate class for the alien behaviour:
+I then went and created a class for the tiles of the alien
 
 <img width="424" height="162" alt="image" src="https://github.com/user-attachments/assets/c040effc-bb15-48e0-829a-c71b76a8baea" />
-<img width="516" height="244" alt="image" src="https://github.com/user-attachments/assets/9d2dc890-3330-46e2-9ed7-e3080e22fcfc" />
 
 Here is what the aliens appear as on screen: 
 
@@ -35,5 +34,46 @@ Here is what the aliens appear as on screen:
 This marks the completion of requirement 1. I am happy with how this has gone so far and there is nothing too complex for anything to break on. Testing for this requirement went fine as there wasn't a whole lot that could have gone wrong. 
 
 ### Requirement 2 
+
+Once my initial Alien class was complete, I set out to create a method that would create an array of Aliens and store that under one variable name that could be then accessed around the program. Very quickly I realised that this would need to be stored in a separate class so I created the class of Aliens. Here is where I will have methods that interact with all of the aliens. 
+
+Here is the method I wrote that declares the bulk group of the aliens:
+
+<img width="618" height="632" alt="image" src="https://github.com/user-attachments/assets/97a8b4b8-e9a2-4963-b832-0b51a1312afc" />
+
+Which appears on the screen like so: 
+
 <img width="455" height="206" alt="image" src="https://github.com/user-attachments/assets/3ae544d9-ee1f-4c04-8fcf-7f4c4acd8496" />
 
+This was a little harder to test for as the size of the screen became an important factor as it then affects how big the Aliens should be, and I found it difficult to alter all of the spacing so I added in a parameter that affects the size of the aliens and as a knock on also deals with spacing of the aliens between each other as that was constantly subject to change with the alien size changing. This was self.tile_size, which was called a few times within the declaration of the aliens array that was just shown.
+
+Something else I also had to do was make it so that the aliens could be shown on the screen from a single method call, which was used above, is this: 
+
+<img width="588" height="198" alt="image" src="https://github.com/user-attachments/assets/239e3a48-2f29-434c-9637-238627170da9" />
+
+### Requirement 3 
+This requirement entails having the aliens be able to move left and right. Firstly, I set out to have a method in the individual alien class that just moves the alien left or right based on a Boolean for the direction. 
+
+<img width="245" height="147" alt="image" src="https://github.com/user-attachments/assets/8b4d8008-bb4c-479b-8284-e82f3490bda0" />
+
+Next I created a method in the Aliens class so that a method can be called once for it to have all of the aliens move. I made this to be able to be called from elsewhere, like the entire code for the aliens is, as I want it to be able to be modular and be able to called from another file, as I anticipate this being able to be put into one of my collaborators files to be used. When I initially was calling the mass movement method while running, it was moving far too quick and just escaped off the screen. To combat this, I created a counter parameter for the movement method, and so that only while the counter had a certain relationship with a number would it move. This was also how I was able to implement a variable speed functionality, as it takes in the counter, and compares it with a variation of the speed. 
+
+<img width="506" height="222" alt="image" src="https://github.com/user-attachments/assets/262c1d74-60c4-411e-a9f9-7b2785d6e949" />
+
+This shows how I was able to have the aliens group left and right, which completes this requirement. 
+
+### Requirement 4 
+This requirement is to do with the aliens detecting the border of the screen and dropping a level, and then changing directions. Firstly I started with creating a method in the Aliens group class, that runs through each alien to check whether the positioning of each is equivalent to or outside the edge of the desired area to roam. 
+
+<img width="665" height="136" alt="image" src="https://github.com/user-attachments/assets/875b72a3-c650-4335-b55d-f90968d1ae8e" />
+
+
+<img width="345" height="118" alt="image" src="https://github.com/user-attachments/assets/28577fb7-5b71-4ec2-af2b-c29c53c4242d" />
+
+This method is called every frame to detect when the aliens are at the border, and then it runs the dropdown method, which is within the individual aliens class, which causes each alien to drop a layer, and to change direction. 
+
+<img width="392" height="94" alt="image" src="https://github.com/user-attachments/assets/d766ac0d-8118-4e2a-849e-7156863631d8" />
+
+That shows how I completed requirement 4. Testing this requirement was a bit more difficult before I had all of the requirements refined, as detection of the edge wasn't working quite right until I stored the xPos for each alien as I wasn't initially saving that. It was also a bit of a task when figuring out the spacing for how much the aliens would drop down by but then I came to the solution that it would be the same as the spacing between rows of aliens. 
+
+### Requirement 5
