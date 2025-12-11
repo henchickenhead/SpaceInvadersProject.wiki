@@ -4,9 +4,9 @@
 
 For my requirement this involved making sure that I have four green barriers that take damage by player bullets and enemy bullets. I will show pictures of code that highlights each stage of completing this requirement.
 
-<img width="619" height="226" alt="Screenshot 2025-12-09 153543" src="https://github.com/user-attachments/assets/b5c4f668-b95e-4329-9365-a8f2599f7a1d" />
+<img width="821" height="159" alt="Screenshot 2025-12-11 192107" src="https://github.com/user-attachments/assets/1ace25f1-8ee3-4ccc-903b-57bfd39fe178" />
 
-In this code I first started all pygame modules hence the 'pygame.init()' code and created a display for the game being 800 pixels wide and 600 pixels tall. I then created two sprite groups with the names 'player_bullets' and 'enemy_bullets' to hold bullets fired by the player and the enemy.
+In this code I created two sprite groups with the names 'player_bullets' and 'enemy_bullets' to hold bullets fired by the player and the enemy.
 
 <img width="982" height="756" alt="Screenshot 2025-12-10 092525" src="https://github.com/user-attachments/assets/ba999da2-a423-48a3-abeb-f0a63a29d34e" />
 
