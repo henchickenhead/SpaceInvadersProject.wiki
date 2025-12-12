@@ -9,7 +9,7 @@ I broke the aliens requirement down into the following smaller requirements:
 6. Have it so that the aliens get shot by the players bullets, and disappear, and the speed increases as aliens die. 
 7. Collation
 
-All screenshots of code displayed are from the final product or very close to.
+All screenshots of code displayed are from the final product or very close to. I thought to have my code be available as an exportable module, so that it can be imported onto whatever file we run the finished product on. This means that I chose to write classes and have the methods in them be the only parts being callable within my file and then I can import it elsewhere to make it easier to tie together.
 
 ### Requirement 1
 Firstly, I set out to create the Alien sprites. 
