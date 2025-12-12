@@ -112,4 +112,9 @@ For this, I just had to create a single method that gets called each frame, that
 
 <img width="706" height="248" alt="image" src="https://github.com/user-attachments/assets/f869c8c1-48cc-487d-b6ae-073ce9a7386b" />
 
-This marks the end of my requirements on their own. After this I went on to work on collating the code altogether, which can be found in the collation wiki page, or [Here](https://github.com/henchickenhead/SpaceInvadersProject/wiki/Collation)
+This marks the end of my requirements on their own. After this I went on to work on collating the code altogether, which can be found in the collation wiki page, or [Here](https://github.com/henchickenhead/SpaceInvadersProject/wiki/Collation) 
+
+### What went well and what could be improved
+Overall I am very happy with how the aliens were put together, I was very happy with the look of the aliens and their overall behaviour. The movement wasn't too hard to sort out, but there was just the more difficult side of things which was the shooting, as not everything was so predictable when dealing with it. 
+
+If I had another chance to do it, the only thing I would have added as well, is mechanics with scoring which I would have assigned to each alien, and would go up per layer. Add different difficulties. 
