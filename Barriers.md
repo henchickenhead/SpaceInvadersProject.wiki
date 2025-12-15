@@ -26,6 +26,12 @@ This code is all about the barrier creation using a Sprite Group with each of th
 
 For the above code I focused on the bullet barriers collision handling for the player bullets and enemy bullets with the 'sprite collide' function. I then focused on the movement of the bullets with the player bullets moving upward, which is toward the enemy, and enemy bullets moving downward, which is toward the player (Gunship) and making sure that when the bullet goes off-screen, it is deleted so that performance of the game is not interrupted. This is indicated in the Pycharm terminal in the demonstration of my solution video with the 'edge of the screen' warning for the bullet meaning that there is a signal in my game that goes off when the bullet is there and initiates a deletion of the bullet.
 
+## Issues Faced
+
+The issues I faced were related to the collision logic for the barriers as I had to make sure that the sprite group for my barriers was the same as the player.py and aliens.py that Tristan and Henry were working on. If not, the player bullets and enemy bullets would not collide with the barrier even if I have implemented the sprite collide function. Another issue I faced was the amount the barrier was being destroyed so I had to implement a granular process whereby the barrier is diminished gradually rather than abruptly.
+
+### Conclusion
+
 This is the requirement 3 complete with four green barriers on the game screen that take damage from the player and enemy. I tested this code in terms of each tile being removed, enemy and player bullets diminishing the barriers and there being no crashes when all the tiles are destroyed. It is working as expected.
 
 Note on Code Versions: This code has been slightly restructured to align with the rest of the project and additions have been made in the shape.py section on GitHub. However, the code shown above still works as intended with regard to game logic and collision handling.
