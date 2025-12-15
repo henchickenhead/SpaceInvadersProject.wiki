@@ -32,6 +32,6 @@ The issues I faced were related to the collision logic for the barriers as I had
 
 ### Conclusion
 
-This is the requirement 3 complete with four green barriers on the game screen that take damage from the player and enemy. I tested this code in terms of each tile being removed, enemy and player bullets diminishing the barriers and there being no crashes when all the tiles are destroyed. It is working as expected.
+This is requirement 3 complete with four green barriers on the game screen that take damage from the player and enemy. I tested this code in terms of each tile being removed, enemy and player bullets diminishing the barriers and there being no crashes when all the tiles are destroyed. It is working as expected.
 
 Note on Code Versions: This code has been slightly restructured to align with the rest of the project and additions have been made in the shape.py section on GitHub. However, the code shown above still works as intended with regard to game logic and collision handling.
