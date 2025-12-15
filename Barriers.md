@@ -30,7 +30,7 @@ For the above code I focused on the bullet barriers collision handling for the p
 
 The issues I faced were related to the collision logic for the barriers as I had to make sure that the sprite group for my barriers was the same as the player.py and aliens.py that Tristan and Henry were working on. If not, the player bullets and enemy bullets would not collide with the barrier even if I have implemented the sprite collide function. Another issue I faced was the amount the barrier was being destroyed so I had to implement a granular process whereby the barrier is diminished gradually rather than abruptly.
 
-### Conclusion
+## Conclusion
 
 This is requirement 3 complete with four green barriers on the game screen that take damage from the player and enemy. I tested this code in terms of each tile being removed, enemy and player bullets diminishing the barriers and there being no crashes when all the tiles are destroyed. It is working as expected.
 
